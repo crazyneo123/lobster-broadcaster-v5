@@ -64,7 +64,7 @@ MIT License - 欢迎教师同行自由使用、修改、二次开发
 **高彦枭** · 龙虾老师
 - 学校：广西防城港市第二中学
 - 公众号：龙虾搞教学
-- GitHub: [@你的用户名](https://github.com/你的用户名)
+- GitHub: [@crazyneo123](https://github.com/crazyneo123)
 
 ---
 
